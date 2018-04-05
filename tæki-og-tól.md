@@ -1,4 +1,4 @@
 * **Python**
-  * *Flask*
-* **javascript**  
+  * *Flask* 
 * **html**
+* **javascript** 
