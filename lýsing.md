@@ -1,5 +1,6 @@
 **ebay v2** by *Arnar Orri Arnarsson*
-* hugmyndin er að gera vefbúð 
-  * þar á að vera hægt að skoða vörur
-  * setja þær í körfu 
-  * kaupa
+* hugmyndin er að gera vefsíðu stútfulla af myndum
+  * þar á að vera hægt logga sig inn
+  * skoða myndir
+  * setja þær í favorites
+  * leita af myndum
