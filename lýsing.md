@@ -5,7 +5,7 @@
   * setja þær í favorites
   * leita af myndum
 
-ég mun halda utanum notendur og þeirra favorites með gangagrunn í líkingu við þetta  
+ég mun halda utanum notendur og þeirra favorites með gagnagrunn í líkingu við þetta  
 https://github.com/ranra/vefur_lokaverk/blob/master/teikningar/vef%20lokverk%20gagnagrunnur.png
 
 
