@@ -1,11 +1,12 @@
-**ebay v2** by *Arnar Orri Arnarsson*
-* hugmyndin er að gera vefsíðu stútfulla af myndum
+**FaceBook v2** by *Arnar Orri Arnarsson*
+* Ég mun fylgja eftir Flask mega tutorial
   * þar á að vera hægt logga sig inn
-  * skoða myndir
-  * setja þær í favorites
-  * leita af myndum
+  * skrifa hugsanir þínar
+  * skoða hvað aðrir hafa að segja
+  * followa fólk
+  
 
-ég mun halda utanum notendur og þeirra favorites með gagnagrunn í líkingu við þetta  
-https://github.com/ranra/vefur_lokaverk/blob/master/teikningar/vef%20lokverk%20gagnagrunnur.png
+
+
 
 
