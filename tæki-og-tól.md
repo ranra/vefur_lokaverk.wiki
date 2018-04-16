@@ -1,6 +1,16 @@
 * **Python**
-  * **Flask** *til að setja upp routing* 
+  * **Flask** *til að setja upp routing*
+  * **Flask-wtf** *fyrir forms*
+  * **Flask-sqlalchemy** *fyrir gagnagrunninn*  
+  * **Flask-migrate** *flytur upplýsingar yfir á gagnagrunninn*  
+  * **werkzeug** *hashar password* 
+  * **Flask-login** *sér um login* 
+  * **Flask-mail** *fyrir email support* 
+  * **pyjwt** *sendir encrypt token með forgot_password emails* 
+  * **Flask-Bootstrap** *sér um að láta síðuna lýta vel út*
+
 * **html**  *til að halda utanum vefsíðuna*
+  * **css** 
 * **javascript** *til að gera flotta fídusa* 
 
-* **SQL** *fyrir gagnagrunninn*
+
