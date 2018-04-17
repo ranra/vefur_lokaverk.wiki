@@ -10,6 +10,7 @@
   * **Flask-Bootstrap** *sér um að láta síðuna lýta vel út*
   * **Flask-Babel** *sér um tungumála þýðingar*
   * **guess-language_spirit** *sér um automatic-tungumála þýðingar*
+  * **request** *sér um http requests*
 
 * **html**  *til að halda utanum vefsíðuna*
   * **css** 
