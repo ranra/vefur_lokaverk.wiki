@@ -8,6 +8,7 @@
   * **Flask-mail** *fyrir email support* 
   * **pyjwt** *sendir encrypt token með forgot_password emails* 
   * **Flask-Bootstrap** *sér um að láta síðuna lýta vel út*
+  * **Flask-Babel** *sér um tungumála þýðingar*
 
 * **html**  *til að halda utanum vefsíðuna*
   * **css** 
