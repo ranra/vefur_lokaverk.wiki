@@ -9,6 +9,7 @@
   * **pyjwt** *sendir encrypt token með forgot_password emails* 
   * **Flask-Bootstrap** *sér um að láta síðuna lýta vel út*
   * **Flask-Babel** *sér um tungumála þýðingar*
+  * **guess-language_spirit** *sér um automatic-tungumála þýðingar*
 
 * **html**  *til að halda utanum vefsíðuna*
   * **css** 
