@@ -12,6 +12,7 @@
   * **guess-language_spirit** *sér um automatic-tungumála þýðingar*
   * **request** *sér um http requests*
   * **python_dotenv** *importar .env files*
+  * **elasticsearch** *sér um full text search*
 
 * **html**  *til að halda utanum vefsíðuna*
   * **css** 
