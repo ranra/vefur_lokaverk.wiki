@@ -16,7 +16,8 @@ svo var settum upp translator til að þýða texta.
 og málið sem síðan er á breytist eftir því hvað vafrarinn biður um.
 en svo var miklu breytt þegar vefsíðunni var hent upp á digital ocean þessvegna er ég með nokkrar möppur eina fyrir 
 [Gamla](https://github.com/ranra/vefur_lokaverk/tree/master/gamla_verkefnid) verkefnið  
-eina fyrir tutorial og svo eina sem er eftir að digital ocean var kynnt til sögunar þar sem maður þyrfti að borga meira til að tranlator myndi virka var honum sleppt meðal margra annara hluta .
+eina sem er [fyrir](https://github.com/ranra/vefur_lokaverk/tree/master/fyrir_deployment) digital ocean  
+og svo eina sem er [Eftir](https://github.com/ranra/vefur_lokaverk/tree/master/microblog) að digital ocean var kynnt til sögunar þar sem maður þyrfti að borga meira til að tranlator myndi virka var honum sleppt meðal margra annara hluta .
  
 notendur geta svo stílar prófílinn sinn og svona  
 þetta er í raun litli þroskahefti bróðir facebook.
