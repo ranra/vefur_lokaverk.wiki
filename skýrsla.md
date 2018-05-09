@@ -1,4 +1,7 @@
-ég fylgdi eftir flask mega tutorial eftir miguel  
+Ég byrjaði á því að gera mína eigin vefsíðu þar sem maður átti að geta loggað  sig inn og skoðað myndir og vistað myndir  
+svona eins og pinterest  [hérna](https://github.com/ranra/vefur_lokaverk/tree/master/gamla_verkefnid)
+ég var kominn einhvað áleiðis með það er ég ákvað að breyta um stefnu og gera frekar Flask mega tutorial.  
+Svo ég fylgdi eftir flask mega tutorial eftir miguel  
 það var helvíti skemmtilegt, mæli með að gera þetta bara að námsefninu  
 gaman að vinna þetta allt í console.  
 ég fór í gegnum þetta allt og las allt sem skrifað var og reyndi eins og ég gat að skilja og læra af ferlinu  
@@ -11,8 +14,12 @@ og við hana er tengdur gagnagrunnur sem geymir notendur og allar færslur.
 
 svo var settum upp translator til að þýða texta.
 og málið sem síðan er á breytist eftir því hvað vafrarinn biður um.
+en svo var miklu breytt þegar vefsíðunni var hent upp á digital ocean þessvegna er ég með nokkrar möppur eina fyrir 
+[Gamla](https://github.com/ranra/vefur_lokaverk/tree/master/gamla_verkefnid) verkefnið  
+eina fyrir tutorial og svo eina sem er eftir að digital ocean var kynnt til sögunar þar sem maður þyrfti að borga meira til að tranlator myndi virka var honum sleppt meðal margra annara hluta .
  
 notendur geta svo stílar prófílinn sinn og svona  
 þetta er í raun litli þroskahefti bróðir facebook.
+þegar ég var að reyna að uploada video notandi þetta screencast forrit þá var það alltaf að biðja mig um að taka virusvörnina af svo ég ákvað bara að taka video af videoinu og setja það á youtube 
  
 
