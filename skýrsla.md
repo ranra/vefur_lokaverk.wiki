@@ -21,6 +21,6 @@ og svo eina sem er [Eftir](https://github.com/ranra/vefur_lokaverk/tree/master/m
  
 notendur geta svo stílar prófílinn sinn og svona  
 þetta er í raun litli þroskahefti bróðir facebook.
-þegar ég var að reyna að uploada video notandi þetta screencast forrit þá var það alltaf að biðja mig um að taka virusvörnina af svo ég ákvað bara að taka video af videoinu og setja það á youtube 
+þegar ég var að reyna að uploada video notandi þetta screencast forrit þá var það alltaf að biðja mig um að taka virusvörnina af svo ég ákvað bara að taka video af videoinu og setja það á youtube [Hérna](https://www.youtube.com/watch?v=Fse67Hz2fIM)
  
 
